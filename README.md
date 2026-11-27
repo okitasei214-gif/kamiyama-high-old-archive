@@ -1,23 +1,28 @@
-# Your Project Title Here
+# Kamiyama High｜AI 互动叙事解谜游戏
 
-Link to weblog: https://git.arts.ac.uk/r-zhou0220252/EMI-Project-Ruoxin-Zhou/tree/main/Final
-Link to video: 
+> 个人独立项目 ｜ 2026.03–2026.06 ｜ 技术栈：Python、PyTorch、Streamlit
 
+## 项目简介
 
-https://git.arts.ac.uk/user-attachments/assets/f1341fb7-d9b5-48a6-a86e-a0b538701fec
+这是一款基于推理动画《冰菓》经典悬案改编的 AI 互动叙事解谜游戏。玩家扮演调查员，通过自由提问向 NPC 求证线索，逐步还原完整真相。
 
-# Introduction
-This project is motivated by my interest in ARGs and interactive text puzzle games, also known as lateral thinking puzzles. After researching many indie puzzle games, I found that most user-created mystery stories have inconsistent logic. This issue weakens players’ immersion and also causes problems for the accurate judgment of computational systems.  
-To solve this problem, this project adopts a complete and logical narrative based on the classic anime *Hyouka*’s cold case. This mature story has reasonable clues, logic and emotional depth, allowing players to participate in the game as investigators and explore the complete storyline.  
+针对多数玩家自创推理故事逻辑不严密、容易破坏沉浸感的问题，本项目选用《冰菓》这套线索与逻辑完整、具备情感深度的成熟故事作为底本，并让计算模型参与到推理引导中。
 
-  
-This project aims to build an immersive interactive text puzzle game based on Python and Streamlit. 
+## 核心工作
 
-# How to run the project:
+- **AI 引导式推理**：自建轻量文本分类模型 ChitaBrain，对玩家的自由提问做语义模糊分类，驱动 NPC 做出“是 / 否 / 无关”的应答，由 AI 引导玩家一步步推理。
+- **玩法与防挫败机制**：独立设计文本解密的玩法、关卡与线索投放、结局解锁等机制，设置连续错误自动投放线索、首次突破奖励等防挫败设计，并经多轮 playtesting 持续迭代。
+- **中英文本地化**：完成游戏界面与内容的中英文双语适配。
 
-1. Please open your terminal.
-2. Navigate into the code directory by typing: `cd code`
-3. Run the app using Streamlit: `streamlit run app.py`
+## 如何运行
 
+1. 打开终端，进入代码目录：`cd code`
+2. 启动应用：`streamlit run app.py`
+3. 浏览器会自动打开游戏页面。
 
+## 目录结构
 
+- `code/`：应用源码、训练好的模型、图片与音效素材
+- `Final/`：每周开发记录（week 1–8）
+- `weblog.md`：项目开发博客
+- `README.md`：本说明
